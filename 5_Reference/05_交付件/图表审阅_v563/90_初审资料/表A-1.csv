@@ -1,0 +1,24 @@
+﻿编号,统计量,数值,计算来源,运行日期
+S01,行为层 SPE_RT ANOVA（8 单元）,"F(7, 80) = 2.792, p = .012, η² = .196",3_Figures/ANOVA/tables/anova_spe_rt.csv,2026-05-08
+S02,行为层 SPE_ACC ANOVA（8 单元）,"F(7, 80) = 1.489, p = .183",同上（anova_spe_acc.csv）,2026-05-08
+S03,行为层 SPE_RT ANOVA（6 单元）,"F(5, 59) = 3.096, p = .015, η² = .208",ANOVA/run_spe_anova_freeze_20260902.py,2026-09-02
+S04,参数层 SPE_v ANOVA（配置 A）,"F(5, 59) = 2.948, p = .019, η² = .200, BF₁₀ = 2.83／3.29",Basic_Hypothesis/SPE_BF_Analysis_Report.md,2026-09-02
+S05,参数层 SPE_v ANOVA（配置 C）,"F(5, 59) = 1.717, p = .145, η² = .127, BF₁₀ = 1.03／0.82",重跑与数据库更新说明_20260913.md,2026-09-13
+S06,SPE_v 稳健子集（G5–G8）,"F(3, 40) = 0.975, p = .414",同上,2026-09-02
+S07,线性回归（SPE_v ~ P + T + W）,"R² = .051, BF₁₀ = 0.73",同上,2026-09-02
+S08,遗漏率（8 条件）,72.3／52.0／36.6／35.4／9.8／6.7／13.4／13.7 %,Omission_Sensitivity/data_summary.csv,2026-06-01
+S09,G1 的 Δv_self（Censor − Drop）,+6.81（95% CI 不重叠）,Omission_Sensitivity/sensitivity_comparison.csv,2026-06-01
+S10,参数恢复（配置 C）,v_self 偏倚 −0.75（Censor）、SPE_v 覆盖率 100%,TenRules_Revision_20260912/param_recovery_refit/,2026-09-13
+S11,遗漏率—偏倚曲线,5%–63% 八水平；ΔSPE_v ≤ 0.26,TenRules_Revision_20260912/param_recovery/,2026-09-12
+S12,收敛诊断（配置 C）,"R̂ ≤ 1.000、ESS ≥ 9,439",fit_diag_G3G8 与 refit 产物,2026-09-13
+S13,Sigmoid 校准（配置 C）,"α₁ = 0.153, β₁ = −0.631, RMSE = 0.704",GP_Sigmoid_Frozen6/step4_*,2026-09-13
+S14,LOCV（6 折）,v_self r = −.10；v_stranger r = +.80,同上（locv_metrics）,2026-09-13
+S15,模型比较聚合 RMSE,1.135／1.232／1.269／8.535,TenRules_Revision_20260912/model_comparison/,2026-09-12
+S16,模型恢复对角率,.575／.000／.675／.000,同上（model_recovery_confusion_prob.csv）,2026-09-12
+S17,PPC 覆盖率（配置 C）,.111／.111／.056／.000／.389,TenRules_Revision_20260912/refit/ppc_refit_coverage.csv,2026-09-13
+S18,研究四行为层（29 人主分析）,ΔRT +32.7 ms（t = 7.12）、ΔACC +0.044,v54_29/behavior_summary_29.json、behav_extra_29.json,2026-12-12
+S19,研究四匹配专属性（29 人主分析）,匹配 +49.0 ms／+9.5 pt；交互 t = 3.65／6.20,v54_29/spe_interaction_29.json,2026-12-12
+S20,研究四可识别性（29 人主分析）,M-T1 ρ 众数 27/29 > 2.65；M-T3 Hessian 4/4 正定，G4 严格收敛、G1–G3 数值平台,v54_29/model_summary_29.json、mt1_diag_29.json,2026-12-12
+S21,跨研究基准,71 数据集；中位 75.9 ms；95.8% 为正,_spe_baseline_load.py,2026-10-27
+S22,身份层级,名人 77.7／陌生人 75.9／非人 60.0／亲密 42.8／熟人 15.3,同上,2026-10-27
+S23,旧 87 人 W 截断,ΔRT −3.3 → +62.6；未正确率 85.8% → 12.9%；真遗漏 71.6% → 5.2%,同上（展示性重算）,2026-10-27

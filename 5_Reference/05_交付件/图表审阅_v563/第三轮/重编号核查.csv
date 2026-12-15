@@ -1,0 +1,12 @@
+﻿被试序号,逐对相同行数（剔除组号及T列）,G7与旧8的RT相同,G8与旧9的RT相同,G7与G8的RT相同
+1,640,False,True,True
+10,640,False,True,True
+11,640,False,True,True
+12,640,False,True,True
+2,640,False,True,True
+3,640,False,True,True
+4,640,False,True,True
+5,640,False,True,True
+6,640,False,True,True
+7,640,False,True,True
+8,640,False,False,True

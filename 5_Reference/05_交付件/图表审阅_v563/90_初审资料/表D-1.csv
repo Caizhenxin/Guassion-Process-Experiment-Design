@@ -1,0 +1,27 @@
+﻿符号／缩略语,含义
+SPE,自我优势效应（self-prioritization effect）
+SMT,自我—他人匹配任务（self-matching task）
+P,练习试次数量（设计空间的练习维度）
+T,刺激呈现时长
+W,反应窗；旧程序为刺激与掩蔽结束后的窗口，新程序为自 onset 起的截止时长
+M,总可用时间（M = T + W，旧程序口径）
+v,漂移率（drift rate）
+a,边界间距（boundary separation）
+z / z_ratio,起点／起点占边界的比例
+t0,非决策时间
+ρ,掩蔽期漂移衰减系数（两阶段模型）
+DDM,漂移扩散模型（drift diffusion model）
+LBA,线性弹道累积模型（linear ballistic accumulation）
+HDDM,层级贝叶斯 DDM（hierarchical Bayesian estimation of DDM）
+GP,高斯过程（Gaussian process）
+ELPD,期望对数点预测密度（expected log pointwise predictive density）
+LOO / LOCV,留一法／留一条件交叉验证
+PPC,后验预测检验（posterior predictive check）
+CRF,条件反应函数（conditional response function）
+SDT,信号检测论（signal detection theory）
+d′ / c,辨别力／判据
+AIPE,参数估计精度（accuracy in parameter estimation）
+ESS,有效样本量（effective sample size）
+MCMC,马尔可夫链蒙特卡洛
+RMSE,均方根误差
+OPN,省略概率网络（omission probability network）
