@@ -1,0 +1,35 @@
+grid [0.03333333333333333, 0.08333333333333333, 0.15, 0.25] [0.8, 1.2, 1.8]
+exp MappingParams(P_ref=120.0, T_ref=0.1, W_ref=1.2, d_ref=0.7, beta_P=1.5, tau_P=30.0, beta_T=0.55, tau_T=0.08, shape_model='exp', beta_S=0.16, beta_SP=0.0, beta_ST=0.1, w_model='W1', a_ref=2.0, delta_a=0.55, tau_a=0.7, t0=0.22, z_ratio=0.5, dz_S=0.1)
+simulation 12 trials 576 omission 0.30888310185185186 n_bad 0 cond 133719.78983406347
+d_ref 0.7 0.1038622 3
+beta_T 0.55 0.3505326 41
+tau_T 0.08 0.1054439 174
+beta_S 0.16 0.1150734 52
+beta_ST 0.1 0.4774998 2281
+a_ref 2.0 0.0744423 1
+delta_a 0.55 1.4132167 661
+tau_a 0.7 2.5336766 1311
+t0 0.22 0.0113585 1
+dz_S 0.1 0.0162321 3
+delta_a vs beta_ST corr -0.0033269456277282977
+lin MappingParams(P_ref=30.0, T_ref=0.1, W_ref=1.2, d_ref=0.6364085494109825, beta_P=0.0, tau_P=30.0, beta_T=1.8970212150131818, tau_T=0.08, shape_model='lin', beta_S=0.1484379180747241, beta_SP=0.0, beta_ST=0.34491294818421475, w_model='W1', a_ref=1.9838705118011626, delta_a=0.13384665268119028, tau_a=0.7, t0=0.22, z_ratio=0.5, dz_S=0.1)
+simulation 12 trials 576 omission 0.3107638888888889 n_bad 0 cond 42976.76302588263
+d_ref 0.6364085 0.0827605 2
+beta_T 1.8970212 0.9712317 27
+beta_S 0.1484379 0.1198278 66
+beta_ST 0.3449129 1.4061148 1662
+a_ref 1.9838705 0.053568 1
+delta_a 0.1338467 0.0923031 48
+t0 0.22 0.0110857 1
+dz_S 0.1 0.0167676 3
+delta_a vs beta_ST corr 0.005406708105568383
+simulation 120 trials 576 omission 0.3107349537037037 n_bad 0 cond 45532.31146551102
+d_ref 0.6364085 0.0828597 2
+beta_T 1.8970212 0.9571754 26
+beta_S 0.1484379 0.1170616 63
+beta_ST 0.3449129 1.3696842 1577
+a_ref 1.9838705 0.0518809 1
+delta_a 0.1338467 0.0911253 47
+t0 0.22 0.010199 1
+dz_S 0.1 0.0158764 3
+delta_a vs beta_ST corr -0.003061598394223942
