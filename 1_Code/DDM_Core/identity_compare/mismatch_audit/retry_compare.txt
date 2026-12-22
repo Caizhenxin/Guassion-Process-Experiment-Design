@@ -1,0 +1,10 @@
+common True 2.5009768116205797 objective change -0.001052120678650681 test change 0.010750427706881283
+         other  self_rt     adv    yes     om  correct
+match                                                 
+0      752.919  758.875  -5.956  0.018 -1.791    1.773
+1      731.186  683.862  47.324  8.690 -5.592    8.690
+interaction True 0.46188414559121194 objective change -0.014808417978656507 test change 0.11958612402411362
+         other  self_rt     adv     yes     om  correct
+match                                                  
+0      748.556  758.784 -10.228   0.925  0.047   -0.971
+1      735.388  681.088  54.299  11.410 -7.444   11.410

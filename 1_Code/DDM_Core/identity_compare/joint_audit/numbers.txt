@@ -1,0 +1,39 @@
+ split     kind      mis  match_rt  reject_other  reject_self  false_alarm_diff  hit_diff      om  mis_om_diff
+     1 observed  28.7132   55.9025      779.4242     750.7110            0.1437    8.6207 18.5704      -1.1494
+     1 specific -13.4237   57.0717      743.5185     756.9422            0.9301    9.7157 21.5269      -1.2793
+     1   shared  19.9862   17.1503      765.2769     745.2906           -2.1417    4.9221 21.3957      -3.3578
+     1 combined  -4.8615   46.3191      753.1998     758.0613            0.0774    8.3848 21.5456      -1.8232
+     1    joint  -5.2197   45.9024      754.0507     759.2704           -0.1508    8.5489 21.4378      -1.8659
+     2 observed  19.7326   43.9301      771.2906     751.5580            0.5747   15.2299 17.2055      -2.1552
+     2 specific -12.9210   54.0915      744.4770     757.3980            0.9383    9.4459 21.7442      -1.4434
+     2   shared  18.5413   16.1610      765.8204     747.2791           -2.1307    4.8603 21.6422      -3.3064
+     2 combined  -2.7529   41.9821      755.7100     758.4628           -0.0786    7.9244 21.7941      -2.0242
+     2    joint  -3.8979   42.2467      756.0488     759.9467           -0.4460    8.0235 21.6992      -2.0584
+ split  group  clipped_subjects  success                                              message  gradient  iterations
+     1      1                 1     True CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH    0.2726          98
+     1      2                 1     True CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH    4.5867          77
+     1      3                 0     True     CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL    0.0047         108
+     1      4                 0     True     CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL    0.0024         143
+     2      1                 1     True CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH    0.6589          39
+     2      2                 1     True CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH    2.6223          44
+     2      3                 0     True     CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL    0.0044         118
+     2      4                 0     True     CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL    0.0028         128
+ split  z_other  z_self  self_delta   gamma  negative_gamma      score  grid_shift  gain_mis  gain_match
+     1   0.5037  0.5457      0.0441 -0.1532              19 -1151.7271      0.1018    4.4190     -1.0073
+     2   0.5077  0.5385      0.0377 -0.1082              20 -1014.0657     -0.0900   -7.7002     11.0474
+ split baseline   delta      se  positive
+     1 specific 10.2574  8.6494        17
+     1   shared -1.7704 11.1363        14
+     1 combined  3.4117  7.1966        13
+     2 specific 11.7439  8.1725        18
+     2   shared  9.5550  7.4806        18
+     2 combined  3.3472  6.9580        16
+    split  omit       mis   match_rt
+16      1     1 -7.196398  46.235318
+17      1     2 -0.866448  48.204641
+18      1     3 -5.445541  46.598306
+19      1     4 -7.208552  43.008149
+36      2     1 -3.802278  42.548319
+37      2     2 -1.497277  42.655741
+38      2     3 -4.036428  45.935220
+39      2     4 -6.056010  38.252349

@@ -1,0 +1,13 @@
+symmetric subjects with clipping 0 near zero 0
+common subjects with clipping 2 near zero 0
+interaction subjects with clipping 1 near zero 0
+common symmetric delta,SE 16.136994976451348 5.932008354676213 group scores [np.float64(5.003779204611249), np.float64(0.17830415895574525), np.float64(4.456927293444011), np.float64(6.497984319440345)]
+interaction symmetric delta,SE 18.476921406074027 8.343175121973157 group scores [np.float64(-0.25870579423331463), np.float64(5.774278471449385), np.float64(5.004068830703218), np.float64(7.957279898154738)]
+interaction common delta,SE 2.339926429622677 5.577017764336197 group scores [np.float64(-5.262484998844563), np.float64(5.59597431249364), np.float64(0.5471415372592077), np.float64(1.4592955787143929)]
+kind            common  interaction    obs  off_z  symmetric
+excluded_group                                              
+0                -5.96       -10.25  28.71  19.47     -13.42
+1                -7.38       -12.10  25.37  19.04     -16.69
+2                -3.98        -5.63  28.66  22.21      -9.36
+3                -6.30       -11.53  32.80  19.55     -14.36
+4                -6.13       -11.48  28.54  17.31     -13.22
